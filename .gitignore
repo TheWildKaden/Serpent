@@ -1,0 +1,7 @@
+.venv/
+.cache/
+.python/
+__pycache__/
+*.sqlite3
+data/private/
+training-output/

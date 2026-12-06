@@ -1,0 +1,4 @@
+FROM serpent
+# Lower memory and prompt-processing cost for short standalone sessions.
+# Coding clients with large system prompts should use serpent (64K).
+PARAMETER num_ctx 8192

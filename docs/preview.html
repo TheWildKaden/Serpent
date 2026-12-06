@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serpent roadmap</title>
+<style>body{margin:40px auto;padding:0 24px;max-width:1100px;font:16px system-ui;background:#101820;color:#e6f3ed}h1,a{color:#83e8b2}.mermaid{background:white;border-radius:12px;padding:24px;overflow:auto}</style>
+<h1>Serpent development roadmap</h1><p>Gemma foundation → validation → dataset training → optimized release.</p>
+<p>Requires internet to load Mermaid. <a href="roadmap.mmd">Graph source</a></p>
+<pre class="mermaid">flowchart TD
+    A[Serpent: Gemma 4 E2B] --&gt; B[Phase 1: foundation implemented]
+    B --&gt; B1[64K agent and 8K laptop profiles]
+    B --&gt; B2[Python installer and MCP internet tools]
+    B --&gt; B3[JSONL dataset retrieval]
+    B1 --&gt; C[Phase 2: hardware and client validation]
+    B2 --&gt; C
+    B3 --&gt; C
+    C --&gt; C1[Measure latency, throughput and memory]
+    C --&gt; C2[Test Codex, OpenCode and Claude Code]
+    C1 --&gt; D[Phase 3: dataset curation and training]
+    C2 --&gt; D
+    D --&gt; D1[Licensed data, deduplication, held-out splits]
+    D1 --&gt; D2[GPU LoRA pilot and quality evaluation]
+    D2 --&gt; E[Phase 4: optimization and release]
+    E --&gt; E1[Export and quantize with native tool template]
+    E --&gt; E2[Publish laptop benchmarks and model card]
+</pre>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.esm.min.mjs';
+mermaid.initialize({startOnLoad:true,securityLevel:'strict',theme:'default'});
+</script></html>

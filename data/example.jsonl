@@ -1,0 +1,2 @@
+{"source":"serpent-project-guide","text":"Serpent uses Gemma 4 E2B with its native tool template. Use serpent for 64K coding-agent context or serpent-laptop for short 8K sessions."}
+{"source":"serpent-project-guide","text":"Verify code changes with focused tests. Report only tests actually executed and cite URLs for internet research."}
