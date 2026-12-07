@@ -4,7 +4,7 @@ A laptop-oriented Ollama configuration based on **Gemma 4 E2B**, with native too
 
 ## Web chat on Vercel
 
-The [`web/`](web/README.md) app adds a responsive streaming chat interface using hosted Gemma 4 through Vercel AI Gateway. Vercel hosts the application and routes inference to model providers; it does not run the local Ollama process. Deployment and live model verification require Vercel access and Gateway credits.
+The [`web/`](web/README.md) app adds a responsive streaming chat interface using hosted Gemma 4 through Vercel AI Gateway. Vercel hosts the application and routes inference to model providers; it does not run the local Ollama process. The app is deployed at [serpent-beta-inky.vercel.app](https://serpent-beta-inky.vercel.app). Live inference is currently blocked by Vercel’s payment-method verification for AI Gateway credits.
 
 ## Install
 
