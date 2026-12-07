@@ -55,3 +55,12 @@ Exit: reproducible laptop installation with measured latency/memory and passing 
 [GitHub-rendered Mermaid graph](graph.md) · [MMD source](roadmap.mmd) · [HTML preview](preview.html)
 
 Regenerate with `python3 scripts/preview.py`. Open the HTML file locally; it loads Mermaid from jsDelivr.
+
+## Hosted chat — implementation complete, deployment pending
+
+- [x] Responsive Next.js chat, streamed replies and cancellation.
+- [x] Gemma 4 26B integration through Vercel AI Gateway using server-side OIDC.
+- [x] Input validation, stream parser tests and production build.
+- [ ] Create KDev Vercel project (connector returned HTTP 403; CLI login required).
+- [ ] Deploy main and verify an authenticated real model reply.
+- [ ] Add web tool execution and durable access/rate controls before public release.

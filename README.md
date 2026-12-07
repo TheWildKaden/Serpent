@@ -2,6 +2,10 @@
 
 A laptop-oriented Ollama configuration based on **Gemma 4 E2B**, with native tool calling and a Python MCP server for internet access and local datasets. This customizes Gemma weights; it is not a newly trained model or a fork of Google's inference source.
 
+## Web chat on Vercel
+
+The [`web/`](web/README.md) app adds a responsive streaming chat interface using hosted Gemma 4 through Vercel AI Gateway. Vercel hosts the application and routes inference to model providers; it does not run the local Ollama process. Deployment and live model verification require Vercel access and Gateway credits.
+
 ## Install
 
 Install current [Ollama](https://ollama.com/download) and start the app or `ollama serve`. On Linux/macOS or WSL:

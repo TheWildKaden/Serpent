@@ -5,3 +5,7 @@ __pycache__/
 *.sqlite3
 data/private/
 training-output/
+node_modules/
+.next/
+.vercel/
+.env*
